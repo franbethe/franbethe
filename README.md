@@ -1,13 +1,12 @@
 # Francisco Bethencourt Lana
 
-Estudiante de último curso del Doble Grado en Matemáticas e Ingeniería Informática en la Universidad Complutense de Madrid (2022–2027).
+Estudiante del Doble Grado en Matemáticas e Ingeniería Informática en la Universidad Complutense de Madrid.
 
-Mi trabajo se sitúa entre las matemáticas aplicadas y la programación: sistemas dinámicos, métodos numéricos y diseño de algoritmos. Me interesan especialmente las finanzas cuantitativas y la parte numérica de la valoración de derivados.
+En este perfil hay proyectos de asignaturas de la carrera:
 
-### Trabajo actual
-
-- **TFG de Matemáticas.** *Estabilidad del movimiento.* Estudio de los teoremas de estabilidad de Lyapunov y del teorema de estabilidad orbital de Poincaré.
-- **TFG de Informática.** Implementación de un algoritmo de hibridación para verificar la estabilidad de sistemas ciberfísicos modelados como autómatas híbridos. El algoritmo sobreaproxima de forma recursiva la dinámica no lineal mediante una inclusión lineal, de modo que se puedan aplicar las técnicas habituales de análisis de estabilidad.
+- **[PC](https://github.com/franbethe/PC):** sistema cliente-servidor en Java para compartir archivos entre usuarios, con locks, monitores y semáforos implementados desde cero (Programación Concurrente).
+- **[IA-I](https://github.com/franbethe/IA-I):** búsqueda de caminos en laberintos 3D y problema de emparejamiento resuelto con búsqueda local, comparados con la solución óptima (Inteligencia Artificial I).
+- **[IA-II](https://github.com/franbethe/IA-II):** segmentación de clientes con clustering y clasificación de datos médicos con árboles de decisión, k-NN y redes neuronales (Inteligencia Artificial II).
 
 ### Lenguajes y herramientas
 
