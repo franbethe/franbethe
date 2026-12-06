@@ -1,21 +1,21 @@
 # Francisco Bethencourt Lana
 
-Final-year student of the Double Degree in Mathematics and Computer Science at Universidad Complutense de Madrid (2022–2027).
+Estudiante de último curso del Doble Grado en Matemáticas e Ingeniería Informática en la Universidad Complutense de Madrid (2022–2027).
 
-My work sits between applied mathematics and programming: dynamical systems, numerical methods and algorithm design. I am particularly interested in quantitative finance and in the numerical side of derivatives pricing.
+Mi trabajo se sitúa entre las matemáticas aplicadas y la programación: sistemas dinámicos, métodos numéricos y diseño de algoritmos. Me interesan especialmente las finanzas cuantitativas y la parte numérica de la valoración de derivados.
 
-### Current work
+### Trabajo actual
 
-- **Bachelor's thesis in Mathematics.** *Stability of Motion.* A study of Lyapunov's stability theorems and Poincaré's orbital stability theorem.
-- **Bachelor's thesis in Computer Science.** Implementation of a hybridization algorithm for stability verification of cyber-physical systems modelled as hybrid automata. The algorithm recursively over-approximates nonlinear dynamics by a linear inclusion, so that standard stability analysis can be applied.
+- **TFG de Matemáticas.** *Estabilidad del movimiento.* Estudio de los teoremas de estabilidad de Lyapunov y del teorema de estabilidad orbital de Poincaré.
+- **TFG de Informática.** Implementación de un algoritmo de hibridación para verificar la estabilidad de sistemas ciberfísicos modelados como autómatas híbridos. El algoritmo sobreaproxima de forma recursiva la dinámica no lineal mediante una inclusión lineal, de modo que se puedan aplicar las técnicas habituales de análisis de estabilidad.
 
-### Languages and tools
+### Lenguajes y herramientas
 
-- **Proficient:** C++, Python
-- **Working knowledge:** C, Java, MATLAB, R, SQL
-- **Academic:** Haskell, Prolog
-- **Tools:** Git, LaTeX, Excel
+- **Dominio:** C++, Python
+- **Conocimientos:** C, Java, MATLAB, R, SQL
+- **Académico:** Haskell, Prolog
+- **Herramientas:** Git, LaTeX, Excel
 
-### Contact
+### Contacto
 
 franbethlana@gmail.com
